@@ -53,11 +53,16 @@ summary::-webkit-details-marker {
   flex-wrap: wrap;
   align-items: center;
   gap: 20px;
-  padding: 28px var(--gutter);
+  padding: 14px var(--gutter);
 }
 .site-header__logo {
   flex: 1 1 0;
+  align-items: center;
   display: flex;
+}
+.site-header__logo img {
+  height: 46px !important;
+  width: auto;
 }
 .site-header__nav {
   flex: 0 0 auto;
