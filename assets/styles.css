@@ -47,8 +47,8 @@ summary::-webkit-details-marker {
   position: sticky;
   top: 0;
   z-index: 20;
-  background: transparent;
-  backdrop-filter: none;
+  background: rgba(0, 0, 0, 0.2);
+  backdrop-filter: blur(8px);
   display: flex;
   flex-wrap: wrap;
   align-items: center;
