@@ -47,8 +47,8 @@ summary::-webkit-details-marker {
   position: sticky;
   top: 0;
   z-index: 20;
-  background: rgba(0, 0, 0, 0.2);
-  backdrop-filter: blur(8px);
+  background: transparent;
+  backdrop-filter: none;
   display: flex;
   flex-wrap: wrap;
   align-items: center;
@@ -393,3 +393,9 @@ summary::-webkit-details-marker {
 
 html.lenis,html.lenis body{height:auto}.lenis.lenis-smooth{scroll-behavior:auto!important}.lenis.lenis-stopped{overflow:hidden}
 
+
+/* Tint the sticky header only after its hero banner has scrolled away. */
+.site-header.is-scrolled {
+  background: rgba(0, 0, 0, 0.2);
+  backdrop-filter: blur(8px);
+}
